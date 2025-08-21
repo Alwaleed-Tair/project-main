@@ -1,0 +1,57 @@
+[
+  {
+    "name": "جامعة الإمام عبدالرحمن بن فيصل",
+    "logo": "/placeholders/iau.png",
+    "website": "https://iau.edu.sa"
+  },
+  {
+    "name": "جامعة الملك سعود",
+    "logo": "/placeholders/ksu.png",
+    "website": "https://ksu.edu.sa"
+  },
+  {
+    "name": "جامعة الأميرة نورة بنت عبدالرحمن",
+    "logo": "/placeholders/pnu.png",
+    "website": "https://pnu.edu.sa"
+  },
+  {
+    "name": "جامعة المجمعة",
+    "logo": "/placeholders/majmaah.png",
+    "website": "https://mu.edu.sa"
+  },
+  {
+    "name": "جامعة طيبة",
+    "logo": "/placeholders/taibah.png",
+    "website": "https://taibahu.edu.sa"
+  },
+  {
+    "name": "جامعة الإمام محمد بن سعود الإسلامية",
+    "logo": "/placeholders/imamu.png",
+    "website": "https://imamu.edu.sa"
+  },
+  {
+    "name": "جامعة الطائف",
+    "logo": "/placeholders/tu.png",
+    "website": "https://tu.edu.sa"
+  },
+  {
+    "name": "جامعة الجوف",
+    "logo": "/placeholders/jouf.png",
+    "website": "https://ju.edu.sa"
+  },
+  {
+    "name": "جامعة الأمير سطام بن عبدالعزيز",
+    "logo": "/placeholders/psau.png",
+    "website": "https://psau.edu.sa"
+  },
+  {
+    "name": "الجامعة الإسلامية بالمدينة المنورة",
+    "logo": "/placeholders/iu.png",
+    "website": "https://iu.edu.sa"
+  },
+  {
+    "name": "جامعة الأصالة",
+    "logo": "/placeholders/alasala.png",
+    "website": "https://alasala.edu.sa"
+  }
+]

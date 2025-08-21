@@ -1,0 +1,26 @@
+[
+  {
+    "key": "participants",
+    "label": "Participants",
+    "value": 1250,
+    "suffix": "+"
+  },
+  {
+    "key": "workshops",
+    "label": "Workshops",
+    "value": 85,
+    "suffix": ""
+  },
+  {
+    "key": "mentors",
+    "label": "Mentors",
+    "value": 45,
+    "suffix": ""
+  },
+  {
+    "key": "success_rate",
+    "label": "Success Rate",
+    "value": 92,
+    "suffix": "%"
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "career-mentoring",
+    "title": "Career Mentoring for Youth",
+    "tags": ["professional", "remote"],
+    "status": "open",
+    "city": "Riyadh",
+    "duration": "6 weeks",
+    "deadline": "2025-09-15",
+    "summary": "Individual mentoring program with specialized experts in career development and professional growth.",
+    "hero": "/placeholders/image1.jpg",
+    "description": "This program aims to equip participants with the necessary tools and skills to build a successful career through individual mentoring sessions with market experts.",
+    "requirements": ["University degree", "Initial work experience", "2 hours per week commitment"],
+    "timeline": [
+      {"week": 1, "topic": "Skills and interests assessment"},
+      {"week": 2, "topic": "Setting career goals"},
+      {"week": 3, "topic": "Building your CV"},
+      {"week": 4, "topic": "Job search strategies"},
+      {"week": 5, "topic": "Interview skills"},
+      {"week": 6, "topic": "Future planning"}
+    ]
+  },
+  {
+    "slug": "tech-leadership",
+    "title": "Tech Leadership",
+    "tags": ["technical", "leadership"],
+    "status": "open",
+    "city": "Jeddah",
+    "duration": "8 weeks",
+    "deadline": "2025-08-30",
+    "summary": "Advanced program for developing leadership skills in the technical field.",
+    "hero": "/placeholders/image2.jpg",
+    "description": "Comprehensive program focusing on developing technical leadership and management skills for ambitious engineers and technicians.",
+    "requirements": ["3+ years technical experience", "Good communication skills", "3 hours per week commitment"],
+    "timeline": [
+      {"week": 1, "topic": "Technical leadership fundamentals"},
+      {"week": 2, "topic": "Managing technical teams"},
+      {"week": 3, "topic": "Strategic planning"},
+      {"week": 4, "topic": "Technical project management"},
+      {"week": 5, "topic": "Effective communication"},
+      {"week": 6, "topic": "Problem solving"},
+      {"week": 7, "topic": "Innovation and development"},
+      {"week": 8, "topic": "Practical application"}
+    ]
+  },
+  {
+    "slug": "academic-guidance",
+    "title": "Academic Guidance",
+    "tags": ["academic", "in-person"],
+    "status": "open",
+    "city": "Dammam",
+    "duration": "4 weeks",
+    "deadline": "2025-07-20",
+    "summary": "Guidance program for university students to choose the right specialization.",
+    "hero": "/placeholders/image3.jpg",
+    "description": "This program helps students make informed decisions about their academic and professional path.",
+    "requirements": ["University student", "Desire for development", "Regular attendance"],
+    "timeline": [
+      {"week": 1, "topic": "Interests and abilities assessment"},
+      {"week": 2, "topic": "Exploring specializations"},
+      {"week": 3, "topic": "Academic planning"},
+      {"week": 4, "topic": "Connecting education with work"}
+    ]
+  },
+  {
+    "slug": "entrepreneurship-mentoring",
+    "title": "Entrepreneurship Mentoring",
+    "tags": ["professional", "remote"],
+    "status": "closed",
+    "city": "Online",
+    "duration": "10 weeks",
+    "deadline": "2025-06-15",
+    "summary": "Comprehensive program to support young entrepreneurs in developing their projects.",
+    "hero": "/placeholders/image4.jpg",
+    "description": "Integrated program providing guidance and support for entrepreneurs from project idea to implementation.",
+    "requirements": ["Clear project idea", "Passion for entrepreneurship", "4 hours per week commitment"],
+    "timeline": [
+      {"week": 1, "topic": "Idea development"},
+      {"week": 2, "topic": "Market research"},
+      {"week": 3, "topic": "Business model"},
+      {"week": 4, "topic": "Business plan"},
+      {"week": 5, "topic": "Funding"},
+      {"week": 6, "topic": "Marketing"},
+      {"week": 7, "topic": "Operations"},
+      {"week": 8, "topic": "Legal aspects"},
+      {"week": 9, "topic": "Implementation"},
+      {"week": 10, "topic": "Follow-up"}
+    ]
+  },
+  {
+    "slug": "digital-skills",
+    "title": "Digital Skills",
+    "tags": ["technical", "in-person"],
+    "status": "open",
+    "city": "Riyadh",
+    "duration": "5 weeks",
+    "deadline": "2025-08-10",
+    "summary": "Program for developing essential digital skills for youth.",
+    "hero": "/placeholders/image5.jpg",
+    "description": "The program focuses on developing digital skills necessary in the modern job market.",
+    "requirements": ["Basic computer skills", "Desire to learn", "Laptop"],
+    "timeline": [
+      {"week": 1, "topic": "Technology fundamentals"},
+      {"week": 2, "topic": "Productivity tools"},
+      {"week": 3, "topic": "Communication tools"},
+      {"week": 4, "topic": "Digital security"},
+      {"week": 5, "topic": "Practical project"}
+    ]
+  },
+  {
+    "slug": "soft-skills-development",
+    "title": "Soft Skills Development",
+    "tags": ["professional", "in-person"],
+    "status": "open",
+    "city": "Jeddah",
+    "duration": "6 weeks",
+    "deadline": "2025-09-01",
+    "summary": "Comprehensive program for developing soft and personal skills.",
+    "hero": "/placeholders/image6.jpg",
+    "description": "Aims to develop personal and communication skills that enhance professional success opportunities.",
+    "requirements": ["Desire for personal development", "Commitment to attendance", "Positive interaction"],
+    "timeline": [
+      {"week": 1, "topic": "Communication skills"},
+      {"week": 2, "topic": "Teamwork"},
+      {"week": 3, "topic": "Leadership"},
+      {"week": 4, "topic": "Time management"},
+      {"week": 5, "topic": "Problem solving"},
+      {"week": 6, "topic": "Creative thinking"}
+    ]
+  }
+]

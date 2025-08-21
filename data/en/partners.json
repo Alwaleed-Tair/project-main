@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Imam Abdulrahman Bin Faisal University",
+    "logo": "/partners/iau.svg",
+    "website": "https://iau.edu.sa"
+  },
+  {
+    "name": "King Saud University",
+    "logo": "/partners/ksu.svg",
+    "website": "https://ksu.edu.sa"
+  },
+  {
+    "name": "Princess Nourah Bint Abdulrahman University",
+    "logo": "/partners/pnu.svg",
+    "website": "https://pnu.edu.sa"
+  },
+  {
+    "name": "Majmaah University",
+    "logo": "/partners/majmaah.svg",
+    "website": "https://mu.edu.sa"
+  },
+  {
+    "name": "Taibah University",
+    "logo": "/partners/taibah.svg",
+    "website": "https://taibahu.edu.sa"
+  },
+  {
+    "name": "Imam Mohammad Ibn Saud Islamic University",
+    "logo": "/partners/imamu.svg",
+    "website": "https://imamu.edu.sa"
+  },
+  {
+    "name": "Taif University",
+    "logo": "/partners/tu.svg",
+    "website": "https://tu.edu.sa"
+  },
+  {
+    "name": "Jouf University",
+    "logo": "/partners/jouf.svg",
+    "website": "https://ju.edu.sa"
+  },
+  {
+    "name": "Prince Sattam Bin Abdulaziz University",
+    "logo": "/partners/psau.svg",
+    "website": "https://psau.edu.sa"
+  },
+  {
+    "name": "Islamic University of Madinah",
+    "logo": "/partners/iu.svg",
+    "website": "https://iu.edu.sa"
+  },
+  {
+    "name": "Alasala University",
+    "logo": "/partners/alasala.svg",
+    "website": "https://alasala.edu.sa"
+  }
+]

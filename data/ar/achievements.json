@@ -1,0 +1,68 @@
+[
+  {
+    "year": 2025,
+    "title": "دعم 120 مشاركًا",
+    "description": "قياس أثر ملموس في فرص التدريب والتوظيف للشباب المشاركين في برامجنا.",
+    "image": "/placeholders/image1.jpg",
+    "metrics": {
+      "participants": 120,
+      "employment_rate": 85,
+      "satisfaction": 95
+    }
+  },
+  {
+    "year": 2024,
+    "title": "إطلاق منصة التعلم الرقمية",
+    "description": "تطوير منصة تفاعلية تخدم أكثر من 500 متدرب عبر المملكة.",
+    "image": "/placeholders/image2.jpg",
+    "metrics": {
+      "users": 500,
+      "completion_rate": 90,
+      "courses": 25
+    }
+  },
+  {
+    "year": 2024,
+    "title": "جائزة أفضل منظمة شبابية",
+    "description": "حصلت لوبك على جائزة أفضل منظمة شبابية لعام 2024 من وزارة الشباب.",
+    "image": "/placeholders/image3.jpg",
+    "metrics": {
+      "recognition": 1,
+      "impact_score": 98,
+      "reach": 1000
+    }
+  },
+  {
+    "year": 2023,
+    "title": "شراكات استراتيجية",
+    "description": "إقامة شراكات مع 15 شركة رائدة لتوفير فرص تدريب وتوظيف للمشاركين.",
+    "image": "/placeholders/image4.jpg",
+    "metrics": {
+      "partners": 15,
+      "job_opportunities": 80,
+      "internships": 45
+    }
+  },
+  {
+    "year": 2023,
+    "title": "توسع جغرافي",
+    "description": "افتتاح مراكز جديدة في 5 مدن سعودية لتقديم خدماتنا لشريحة أوسع من الشباب.",
+    "image": "/placeholders/image5.jpg",
+    "metrics": {
+      "cities": 5,
+      "centers": 8,
+      "coverage": 75
+    }
+  },
+  {
+    "year": 2022,
+    "title": "تأسيس المنظمة",
+    "description": "بداية رحلة لوبك مع رؤية واضحة لتمكين الشباب وتطوير قدراتهم.",
+    "image": "/placeholders/image6.jpg",
+    "metrics": {
+      "founding_members": 5,
+      "initial_programs": 3,
+      "first_cohort": 25
+    }
+  }
+]

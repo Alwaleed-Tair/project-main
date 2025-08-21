@@ -1,0 +1,68 @@
+[
+  {
+    "slug": "new-partnership-tech",
+    "title": "New Partnership with Leading Tech Company",
+    "summary": "Strategic partnership agreement signed to provide technology training opportunities.",
+    "content": "Lobk Organization announced signing a new strategic partnership with one of the Kingdom's leading tech companies, which will provide advanced training and development opportunities for over 100 young men and women in programming, artificial intelligence, and data science fields.",
+    "date": "2025-01-15",
+    "author": "Lobk Team",
+    "image": "/placeholders/image1.jpg",
+    "tags": ["partnerships", "technology"],
+    "readTime": 3
+  },
+  {
+    "slug": "youth-conference-2025",
+    "title": "Annual Youth Conference 2025",
+    "summary": "Announcement of the annual youth conference with regional and international expert participation.",
+    "content": "Lobk Organization is preparing to organize the Annual Youth Conference 2025 under the theme 'Future Leaders', which will see participation from over 500 young people and experts from inside and outside the Kingdom to discuss the latest trends in youth development and leadership.",
+    "date": "2025-01-10",
+    "author": "Events Management",
+    "image": "/placeholders/image2.jpg",
+    "tags": ["conference", "events"],
+    "readTime": 4
+  },
+  {
+    "slug": "success-story-ahmed",
+    "title": "Success Story: Ahmed Al-Khalidi",
+    "summary": "From trainee to successful entrepreneur, an inspiring story of one of our program graduates.",
+    "content": "Ahmed Al-Khalidi, a graduate of Lobk's entrepreneurship program, tells his success story of founding a tech startup that achieved remarkable growth in less than a year, confirming the effectiveness of the organization's programs in preparing youth for the job market.",
+    "date": "2025-01-05",
+    "author": "Communications Department",
+    "image": "/placeholders/image3.jpg",
+    "tags": ["success stories", "entrepreneurship"],
+    "readTime": 5
+  },
+  {
+    "slug": "new-training-center",
+    "title": "Opening New Training Center in Abha",
+    "summary": "Lobk services expand to include Asir region through an advanced training center.",
+    "content": "Lobk Organization opened a new training center in Abha city, making it the seventh in its chain of centers across the Kingdom. The center is equipped with the latest technologies and provides an advanced learning environment supporting professional and personal development programs for youth in the southern region.",
+    "date": "2024-12-20",
+    "author": "Development Management",
+    "image": "/placeholders/image4.jpg",
+    "tags": ["opening", "expansion"],
+    "readTime": 3
+  },
+  {
+    "slug": "digital-skills-report",
+    "title": "Digital Skills Report 2024",
+    "summary": "Publishing the annual report on the state of digital skills among Saudi youth.",
+    "content": "Lobk Organization issued its annual report on digital skills, which monitors the development of Saudi youth capabilities in technology and identifies gaps that need to be addressed through specialized training programs.",
+    "date": "2024-12-15",
+    "author": "Research Department",
+    "image": "/placeholders/image5.jpg",
+    "tags": ["reports", "digital skills"],
+    "readTime": 6
+  },
+  {
+    "slug": "volunteer-program-launch",
+    "title": "Volunteer Program Launch",
+    "summary": "Inviting youth to participate in the volunteer program to support organization activities.",
+    "content": "Lobk Organization launched a new volunteer program aimed at involving youth in the organization's activities and enabling them to gain valuable experience in various fields such as training, organization, and digital marketing.",
+    "date": "2024-12-10",
+    "author": "Human Resources Department",
+    "image": "/placeholders/image6.jpg",
+    "tags": ["volunteering", "participation"],
+    "readTime": 4
+  }
+]

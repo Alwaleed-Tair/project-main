@@ -1,0 +1,68 @@
+[
+  {
+    "year": 2025,
+    "title": "Supporting 120 Participants",
+    "description": "Measurable impact on training and employment opportunities for youth participating in our programs.",
+    "image": "/placeholders/image1.jpg",
+    "metrics": {
+      "participants": 120,
+      "employment_rate": 85,
+      "satisfaction": 95
+    }
+  },
+  {
+    "year": 2024,
+    "title": "Digital Learning Platform Launch",
+    "description": "Developed an interactive platform serving over 500 trainees across the Kingdom.",
+    "image": "/placeholders/image2.jpg",
+    "metrics": {
+      "users": 500,
+      "completion_rate": 90,
+      "courses": 25
+    }
+  },
+  {
+    "year": 2024,
+    "title": "Best Youth Organization Award",
+    "description": "Lobk received the Best Youth Organization Award 2024 from the Ministry of Youth.",
+    "image": "/placeholders/image3.jpg",
+    "metrics": {
+      "recognition": 1,
+      "impact_score": 98,
+      "reach": 1000
+    }
+  },
+  {
+    "year": 2023,
+    "title": "Strategic Partnerships",
+    "description": "Established partnerships with 15 leading companies to provide training and employment opportunities.",
+    "image": "/placeholders/image4.jpg",
+    "metrics": {
+      "partners": 15,
+      "job_opportunities": 80,
+      "internships": 45
+    }
+  },
+  {
+    "year": 2023,
+    "title": "Geographic Expansion",
+    "description": "Opened new centers in 5 Saudi cities to serve a wider segment of youth.",
+    "image": "/placeholders/image5.jpg",
+    "metrics": {
+      "cities": 5,
+      "centers": 8,
+      "coverage": 75
+    }
+  },
+  {
+    "year": 2022,
+    "title": "Organization Founding",
+    "description": "Beginning of Lobk's journey with a clear vision to empower youth and develop their capabilities.",
+    "image": "/placeholders/image6.jpg",
+    "metrics": {
+      "founding_members": 5,
+      "initial_programs": 3,
+      "first_cohort": 25
+    }
+  }
+]
